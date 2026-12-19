@@ -156,8 +156,16 @@
           <span class="theme-question">How can a deployed model keep learning from unlabelled test data when the world drifts, recurs and never stands still?</span>
         </summary>
         <div class="theme-body">
-          <p>Models are trained once and then meet conditions that keep moving. This theme develops methods that adapt at deployment time, without source data or labels. The work includes self-training with learned adversarial augmentations, learnable test-time augmentation for medical image segmentation, normalisation statistics that stay correct when test streams are temporally correlated, and a reservoir of specialised models that recognises recurring domains instead of relearning them. Across these projects the question is how adaptation can stay stable over long, evolving deployments.</p>
+          <p>Models are trained once and then meet conditions that keep moving. This theme develops methods that adapt at deployment time, without source data or labels. The work includes self-training with learned adversarial augmentations, learnable test-time augmentation for medical image segmentation, normalisation statistics that stay correct when test streams are temporally correlated, a reservoir of specialised models that recognises recurring domains instead of relearning them, and an associative long-term memory that recalls earlier adaptation when a condition returns. Across these projects the question is how adaptation can stay stable over long, evolving deployments.</p>
           <ul class="theme-papers">
+          <li class="mini">
+            <span class="plate"><img src="images/ENGRAM.png" alt="Teaser figure for ENGRAM" loading="lazy" decoding="async"></span>
+            <div>
+              <p class="mini-title"><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">ENGRAM: Associative Recall for Prolonged Test-Time Adaptation</a></p>
+              <p class="mini-venue">ICLR 2027</p>
+              <p class="mini-links"><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">preprint</a> &middot; <a href="https://github.com/A3-Lab-AU/ENGRAM" target="_blank" rel="noopener noreferrer">code</a></p>
+            </div>
+          </li>
           <li class="mini">
             <span class="plate"><img src="images/ReservoirTTA.png" alt="Teaser figure for ReservoirTTA" loading="lazy" decoding="async"></span>
             <div>
@@ -199,14 +207,28 @@
           <span class="theme-question">When a vision–language model reads a scan or answers a clinical question, how do we know when to trust it?</span>
         </summary>
         <div class="theme-body">
-          <p>Foundation models now read radiology images, answer medical questions and ground language in anatomy, yet confident errors and hallucinated findings remain. This theme builds multimodal medical AI whose uncertainty is explicit. It includes transductive conformal prediction that returns set-valued answers with coverage guarantees for medical vision–language models, counterfactual decoding that suppresses hallucinations in medical visual question answering, disease-aware vision–language pretraining for 3D CT, and prompt learning with vision–language models for few-shot histopathology.</p>
+          <p>Foundation models now read radiology images, answer medical questions and ground language in anatomy, yet confident errors and hallucinated findings remain. This theme builds multimodal medical AI whose uncertainty is explicit. It includes transductive conformal prediction that returns set-valued answers with coverage guarantees for medical vision–language models, counterfactual decoding that suppresses hallucinations in medical visual question answering, disease-aware vision–language pretraining for 3D CT, and prompt learning with vision–language models for few-shot histopathology. Recent work maps where a model's verification of its own answers is reliable and repairs it where it is not, and identifies fixation heads that steer which image region a model describes.</p>
           <ul class="theme-papers">
-            <li class="mini">
+          <li class="mini">
+            <span class="plate"><img src="images/Fixation.png" alt="Teaser figure for Steerable but Not Readable" loading="lazy" decoding="async"></span>
+            <div>
+              <p class="mini-title">Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</p>
+              <p class="mini-venue">ICLR 2027</p>
+            </div>
+          </li>
+          <li class="mini">
+            <span class="plate"><img src="images/Mirage.png" alt="Teaser figure for Verification Mirage" loading="lazy" decoding="async"></span>
+            <div>
+              <p class="mini-title">Verification Mirage: Mapping and Repairing the Reliability Boundary of Self-Verification in Medical VQA</p>
+              <p class="mini-venue">ICLR 2027</p>
+            </div>
+          </li>
+          <li class="mini">
             <span class="plate"><img src="images/ULTRA.png" alt="Teaser figure for ULTRA" loading="lazy" decoding="async"></span>
             <div>
               <p class="mini-title"><a href="https://arxiv.org/pdf/2612.00288" target="_blank" rel="noopener noreferrer">ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays</a></p>
               <p class="mini-venue">arXiv 2026</p>
-              <p class="mini-links"><a href="https://arxiv.org/abs/2612.00288" target="_blank" rel="noopener noreferrer">abstract</a> &middot; <a href="https://arxiv.org/pdf/2612.00288" target="_blank" rel="noopener noreferrer">preprint</a></p>
+              <p class="mini-links"><a href="https://arxiv.org/pdf/2612.00288" target="_blank" rel="noopener noreferrer">preprint</a></p>
             </div>
           </li>
           <li class="mini">
@@ -214,16 +236,15 @@
             <div>
               <p class="mini-title"><a href="https://arxiv.org/pdf/2611.00041" target="_blank" rel="noopener noreferrer">Think Before You Locate: Clinical Chain-of-Thought Supervision for Sequential Medical Image Grounding</a></p>
               <p class="mini-venue">arXiv 2026</p>
-              <p class="mini-links"><a href="https://arxiv.org/abs/2611.00041" target="_blank" rel="noopener noreferrer">abstract</a> &middot; <a href="https://arxiv.org/pdf/2611.00041" target="_blank" rel="noopener noreferrer">preprint</a></p>
+              <p class="mini-links"><a href="https://arxiv.org/pdf/2611.00041" target="_blank" rel="noopener noreferrer">preprint</a></p>
             </div>
           </li>
-
           <li class="mini">
             <span class="plate"><img src="images/lata.png" alt="Teaser figure for LATA" loading="lazy" decoding="async"></span>
             <div>
-              <p class="mini-title"><a href="https://www.arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs</a></p>
+              <p class="mini-title"><a href="https://arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs</a></p>
               <p class="mini-venue">CVPR 2026 &middot; Oral</p>
-              <p class="mini-links"><a href="https://www.arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">preprint</a> &middot; <a href="https://github.com/aj-das-research/LATA-implementation/" target="_blank" rel="noopener noreferrer">code</a> &middot; <a href="https://www.youtube.com/watch?v=Lspv-w6CXOU" target="_blank" rel="noopener noreferrer">video</a></p>
+              <p class="mini-links"><a href="https://arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">preprint</a> &middot; <a href="https://github.com/aj-das-research/LATA-implementation/" target="_blank" rel="noopener noreferrer">code</a> &middot; <a href="https://www.youtube.com/watch?v=Lspv-w6CXOU" target="_blank" rel="noopener noreferrer">video</a></p>
             </div>
           </li>
           <li class="mini">
@@ -362,23 +383,33 @@
       date. Keep about seven items in this visible list; move the oldest into the
       "Show earlier news" archive further down, under its year heading
       (<h3 class="news-year">). Link anything about STORM to storm.html.
-      Plain sentences, British spelling, no emojis.
+      Plain sentences, British spelling.
     -->
     <ol class="news-list">
-
       <li class="news-item">
-        <time class="news-date" datetime="2026-10">December 2026</time>
+        <time class="news-date" datetime="2026-12">December 2026</time>
+        <p class="news-text">🎉 My TOUCHSTONE project on tactile robot imagination has been awarded an AUFF NOVA grant by the Aarhus University Research Foundation.</p>
+      </li>
+      <li class="news-item">
+        <time class="news-date" datetime="2026-12">December 2026</time>
+        <p class="news-text">Three papers have been accepted to ICLR 2027 — <a href="#pub-engram">ENGRAM</a> on associative recall for prolonged test-time adaptation, <a href="#pub-fixation-heads">Steerable but Not Readable</a> on fixation heads in medical vision–language models, and <a href="#pub-verification-mirage">Verification Mirage</a> on the reliability boundary of self-verification in medical VQA.</p>
+      </li>
+      <li class="news-item">
+        <time class="news-date" datetime="2026-12">December 2026</time>
+        <p class="news-text">Hiring two PhD students and one postdoc in Physical AI and robot learning at the A3 Lab, with application deadlines in January 2027. See the <a href="#positions">open positions</a>.</p>
+      </li>
+      <li class="news-item">
+        <time class="news-date" datetime="2026-12">December 2026</time>
         <p class="news-text">Our paper on multi-agent path finding has been accepted to AAAI 2027.</p>
       </li>
       <li class="news-item">
-        <time class="news-date" datetime="2026-06">November 2026</time>
+        <time class="news-date" datetime="2026-11">November 2026</time>
         <p class="news-text">🎉 My AU Connect project with NGIN A/S on robot adaptation for automotive remanufacturing has been funded.</p>
       </li>
-
-<li class="news-item">
-  <time class="news-date" datetime="2026-10">October 2026</time>
-  <p class="news-text">🏆 Recognized as an Outstanding Reviewer for CVPR 2026.</p>
-</li>
+      <li class="news-item">
+        <time class="news-date" datetime="2026-10">October 2026</time>
+        <p class="news-text">🏆 Recognised as an Outstanding Reviewer for CVPR 2026.</p>
+      </li>
       <li class="news-item">
         <time class="news-date" datetime="2026-10">October 2026</time>
         <p class="news-text">Awarded DKK 7.2 million from Independent Research Fund Denmark to lead <a href="storm.html">STORM</a>, developing robots that use touch to adapt safely to changing conditions.</p>
@@ -387,31 +418,31 @@
         <time class="news-date" datetime="2026-10">October 2026</time>
         <p class="news-text">Elected as an ELLIS Scholar at the ELLIS Unit Lausanne.</p>
       </li>
-      <li class="news-item">
-        <time class="news-date" datetime="2026-08">August 2026</time>
-        <p class="news-text">Two papers have been accepted to EMNLP 2026 (CORE A*) — one to the Main Conference and one to Findings of the ACL.</p>
-      </li>
-      <li class="news-item">
-        <time class="news-date" datetime="2026-08">August 2026</time>
-        <p class="news-text"><a href="https://radfinder.github.io/" target="_blank" rel="noopener noreferrer">RadFinder</a> (our disease-aware VLM for 3D CT) has been accepted to MICCAI 2026 (Oral).</p>
-      </li>
-      <li class="news-item">
-        <time class="news-date" datetime="2026-06">June 2026</time>
-        <p class="news-text">🎉 My DIGIT grant proposal has been selected for funding.</p>
-      </li>
-      <li class="news-item">
-        <time class="news-date" datetime="2026-06">June 2026</time>
-        <p class="news-text">One paper has been accepted to ECCV 2026.</p>
-      </li>
-      <li class="news-item">
-        <time class="news-date" datetime="2026-06">June 2026</time>
-        <p class="news-text">Several papers have been accepted to MICCAI 2026.</p>
-      </li>
     </ol>
     <details class="news-archive" id="news-archive">
       <summary class="btn btn-ghost news-more"><span class="when-closed">Show earlier news</span><span class="when-open">Hide earlier news</span></summary>
       <h3 class="news-year">2026</h3>
       <ol class="news-list">
+        <li class="news-item">
+          <time class="news-date" datetime="2026-08">August 2026</time>
+          <p class="news-text">Two papers have been accepted to EMNLP 2026 (CORE A*) — one to the Main Conference and one to Findings of the ACL.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-08">August 2026</time>
+          <p class="news-text"><a href="https://radfinder.github.io/" target="_blank" rel="noopener noreferrer">RadFinder</a> (our disease-aware VLM for 3D CT) has been accepted to MICCAI 2026 (Oral).</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-06">June 2026</time>
+          <p class="news-text">🎉 My DIGIT grant proposal has been selected for funding.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-06">June 2026</time>
+          <p class="news-text">One paper has been accepted to ECCV 2026.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-06">June 2026</time>
+          <p class="news-text">Several papers have been accepted to MICCAI 2026.</p>
+        </li>
         <li class="news-item">
           <time class="news-date" datetime="2026-05">May 2026</time>
           <p class="news-text">I have been awarded an <a href="https://aias.au.dk/aias-fellows/associate-fellows" target="_blank" rel="noopener noreferrer">AIAS Associate Fellowship</a> at Aarhus University.</p>
@@ -593,6 +624,7 @@
       <div class="chip-group" role="group" aria-label="Year">
         <span class="chip-group-label">Year</span>
         <button class="chip" type="button" aria-pressed="true" data-filter="year" data-value="all">All</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2027">2027</button>
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2026">2026</button>
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2025">2025</button>
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2024">2024</button>
@@ -600,54 +632,70 @@
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="older">2022 and earlier</button>
       </div>
       <div class="pub-status">
-        <p class="pub-count" aria-live="polite">Showing 12 of 41 publications</p>
+        <p class="pub-count" aria-live="polite">Showing 15 of 46 publications</p>
         <button class="pub-reset pub-reset-inline" type="button" hidden>Reset filters</button>
       </div>
     </div>
     <!--
       To add a paper, copy one <article class="pub"> block below and edit it (newest first).
-      data-year  = four-digit year; it drives the Year filter (2022 and earlier share one chip).
+      data-year  = the venue year, four digits (ICLR 2027 is 2027); it drives the Year filter
+                   (2022 and earlier share one chip). Add a Year chip above when a new year first appears.
       data-tags  = space-separated topics, chosen from: adaptation multimodal medical representation anomaly
                    (the Topic chips match these; a paper may carry several tags without being listed twice).
       Add the class "pub-selected" to show the paper in the default "Selected" view, and the
-      <span class="tag-new">New</span> marker for a recent acceptance. Keep the figure inside
+      <span class="tag-new">New</span> marker for the latest acceptances only (take it off older entries
+      when newer ones arrive). Keep the figure inside
       <span class="plate"> so every figure sits in the same framed plate, and leave out
       the <p class="pub-links"> line rather than linking to a page that does not exist yet.
     -->
-    <div class="pub-list" id="pub-list" data-view="selected" data-total="41">
-      <article class="pub" data-topic="multimodal medical" data-year="2026">
-  <div class="pub-thumb">
-    <img src="images/ULTRA.png" alt="Teaser for ULTRA" loading="lazy" decoding="async">
-  </div>
-  <div class="pub-body">
-    <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.00288" target="_blank" rel="noopener noreferrer">ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays</a></h3>
-    <p class="pub-authors">Yinghong Yu, Tianming Du, Simon Ging, Maximilian Henkel, Wenxuan Li, Lam Ngo, Pedro R. A. S. Bassi, Xinze Zhou, Wei Zhao, Jiazhen Pan, Zongwei Zhou, <b>Behzad Bozorgtabar</b>, Daniel Rueckert, Jiancheng Yang</p>
-    <p class="pub-venue">arXiv 2026 &middot; <span class="badge preprint">preprint</span></p>
-    <p class="pub-links">
-      <a href="https://arxiv.org/abs/2612.00288" target="_blank" rel="noopener noreferrer">abstract</a> &middot;
-      <a href="https://arxiv.org/pdf/2612.00288" target="_blank" rel="noopener noreferrer">pdf</a>
-    </p>
-  </div>
-</article>
-
-<article class="pub" data-topic="multimodal medical" data-year="2026">
-  <div class="pub-thumb">
-    <img src="images/medchain.png" alt="Teaser for Think Before You Locate" loading="lazy" decoding="async">
-  </div>
-  <div class="pub-body">
-    <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.00041" target="_blank" rel="noopener noreferrer">Think Before You Locate: Clinical Chain-of-Thought Supervision for Sequential Medical Image Grounding</a></h3>
-    <p class="pub-authors">Adinath Madhavrao Dukre, Govinda Kolli, Yifan Lu, Ziyun Zou, Azmine Toushik Wasi, Sara Atito, <b>Behzad Bozorgtabar</b>, Dwarikanath Mahapatra, Muhammad Awais, Imran Razzak</p>
-    <p class="pub-venue">arXiv 2026 &middot; <span class="badge preprint">preprint</span></p>
-    <p class="pub-links">
-      <a href="https://arxiv.org/abs/2611.00041" target="_blank" rel="noopener noreferrer">abstract</a> &middot;
-      <a href="https://arxiv.org/pdf/2611.00041" target="_blank" rel="noopener noreferrer">pdf</a>
-    </p>
-  </div>
-</article>
+    <div class="pub-list" id="pub-list" data-view="selected" data-total="46">
+      <article class="pub pub-selected" id="pub-engram" data-year="2027" data-tags="adaptation">
+        <span class="plate"><img src="images/ENGRAM.png" alt="Teaser figure for ENGRAM" loading="lazy" decoding="async"></span>
+        <div>
+          <p class="pub-title"><span class="tag-new">New</span><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">ENGRAM: Associative Recall for Prolonged Test-Time Adaptation</a></p>
+          <p class="pub-authors">Dwarikanath Mahapatra, Abhijit Das, Sudipta Roy, Zongyuan Ge, Jiancheng Yang, Xiaoxiao Li, Imran Razzak, <b>Behzad Bozorgtabar</b></p>
+          <p class="pub-venue"><strong>ICLR 2027</strong></p>
+          <p class="pub-links"><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">preprint</a><a href="https://github.com/A3-Lab-AU/ENGRAM" target="_blank" rel="noopener noreferrer">code</a></p>
+        </div>
+      </article>
+      <article class="pub pub-selected" id="pub-fixation-heads" data-year="2027" data-tags="multimodal medical">
+        <span class="plate"><img src="images/Fixation.png" alt="Teaser figure for Steerable but Not Readable" loading="lazy" decoding="async"></span>
+        <div>
+          <p class="pub-title"><span class="tag-new">New</span>Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</p>
+          <p class="pub-authors">Abhijit Das, Utathya Aich, <b>Behzad Bozorgtabar</b>, Dwarikanath Mahapatra, Imran Razzak</p>
+          <p class="pub-venue"><strong>ICLR 2027</strong></p>
+        </div>
+      </article>
+      <article class="pub pub-selected" id="pub-verification-mirage" data-year="2027" data-tags="multimodal medical">
+        <span class="plate"><img src="images/Mirage.png" alt="Teaser figure for Verification Mirage" loading="lazy" decoding="async"></span>
+        <div>
+          <p class="pub-title"><span class="tag-new">New</span>Verification Mirage: Mapping and Repairing the Reliability Boundary of Self-Verification in Medical VQA</p>
+          <p class="pub-authors">Ruinan Jin, Beidi Zhao, Myeongkyun Kang, Jiaqi Liu, <b>Behzad Bozorgtabar</b>, Qiong Zhang, Xiaoxiao Li</p>
+          <p class="pub-venue"><strong>ICLR 2027</strong></p>
+        </div>
+      </article>
+      <article class="pub" id="pub-ultra" data-year="2026" data-tags="multimodal medical">
+        <span class="plate"><img src="images/ULTRA.png" alt="Teaser figure for ULTRA" loading="lazy" decoding="async"></span>
+        <div>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2612.00288" target="_blank" rel="noopener noreferrer">ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays</a></p>
+          <p class="pub-authors">Yinghong Yu, Tianming Du, Simon Ging, Maximilian Henkel, Wenxuan Li, Lam Ngo, Pedro R. A. S. Bassi, Xinze Zhou, Wei Zhao, Jiazhen Pan, Zongwei Zhou, <b>Behzad Bozorgtabar</b>, Daniel Rueckert, Jiancheng Yang</p>
+          <p class="pub-venue"><strong>arXiv 2026</strong></p>
+          <p class="pub-links"><a href="https://arxiv.org/pdf/2612.00288" target="_blank" rel="noopener noreferrer">preprint</a></p>
+        </div>
+      </article>
+      <article class="pub" id="pub-think-before-you-locate" data-year="2026" data-tags="multimodal medical">
+        <span class="plate"><img src="images/medchain.png" alt="Teaser figure for Think Before You Locate" loading="lazy" decoding="async"></span>
+        <div>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2611.00041" target="_blank" rel="noopener noreferrer">Think Before You Locate: Clinical Chain-of-Thought Supervision for Sequential Medical Image Grounding</a></p>
+          <p class="pub-authors">Adinath Madhavrao Dukre, Govinda Kolli, Yifan Lu, Ziyun Zou, Azmine Toushik Wasi, Sara Atito, <b>Behzad Bozorgtabar</b>, Dwarikanath Mahapatra, Muhammad Awais, Imran Razzak</p>
+          <p class="pub-venue"><strong>arXiv 2026</strong></p>
+          <p class="pub-links"><a href="https://arxiv.org/pdf/2611.00041" target="_blank" rel="noopener noreferrer">preprint</a></p>
+        </div>
+      </article>
       <article class="pub" id="pub-physassistbench" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/PHYSASSISTBENCH.png" alt="Teaser figure for Are LLMs Ready to Assist Physicians? PhysAssistBench for Interactive Doctor-Patient-EHR Assistance" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span><a href="https://arxiv.org/pdf/2606.18613" target="_blank" rel="noopener noreferrer">Are LLMs Ready to Assist Physicians? PhysAssistBench for Interactive Doctor-Patient-EHR Assistance</a></p>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2606.18613" target="_blank" rel="noopener noreferrer">Are LLMs Ready to Assist Physicians? PhysAssistBench for Interactive Doctor-Patient-EHR Assistance</a></p>
           <p class="pub-authors">Tianming Du, Peijie Yu, Sihan Shang, Danli Shi, My Linh Nguyen, Shengbo Gao, Guangyuan Li, Yinghong Yu, Yan Jiang, Qianlong Zhao, <b>Behzad Bozorgtabar</b>, Shaoxiong Ji, Jiazhen Pan, Daniel Rueckert, Jiancheng Yang</p>
           <p class="pub-venue"><strong>EMNLP 2026 — Findings of the ACL</strong></p>
           <p class="pub-links"><a href="https://arxiv.org/pdf/2606.18613" target="_blank" rel="noopener noreferrer">preprint</a></p>
@@ -656,7 +704,7 @@
       <article class="pub" id="pub-lens" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/LENS.png" alt="Teaser figure for LENS" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span>LENS: Exploiting the Cross-View Stability Gap for Hallucination Mitigation in Medical Vision–Language Models</p>
+          <p class="pub-title">LENS: Exploiting the Cross-View Stability Gap for Hallucination Mitigation in Medical Vision–Language Models</p>
           <p class="pub-authors">Dwarikanath Mahapatra, Abhijit Das, Sudipta Roy, <b>Behzad Bozorgtabar</b>, Imran Razzak</p>
           <p class="pub-venue"><strong>EMNLP 2026 — Main Conference</strong></p>
         </div>
@@ -664,24 +712,24 @@
       <article class="pub pub-selected" id="pub-pccd-medvqa" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/ECCV26.png" alt="Teaser figure for Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span>Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA</p>
+          <p class="pub-title">Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA</p>
           <p class="pub-authors">Dwarikanath Mahapatra, Abhijit Das, Manish Kumar Pandey, Joy Dhar, Sudipta Roy, Zongyuan Ge, <b>Behzad Bozorgtabar</b>, Imran Razzak</p>
           <p class="pub-venue"><strong>ECCV 2026</strong></p>
         </div>
       </article>
-      <article class="pub pub-selected" id="pub-lata" data-year="2026" data-tags="uncertainty multimodal medical adaptation">
+      <article class="pub pub-selected" id="pub-lata" data-year="2026" data-tags="adaptation multimodal medical">
         <span class="plate"><img src="images/lata.png" alt="Teaser figure for LATA" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span><a href="https://www.arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs</a></p>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs</a></p>
           <p class="pub-authors"><b>Behzad Bozorgtabar</b>, Dwarikanath Mahapatra, Sudipta Roy, Muzammal Naseer, Imran Razzak, Zongyuan Ge</p>
           <p class="pub-venue"><strong>CVPR 2026</strong><span class="badge">Oral</span></p>
-<p class="pub-links"><a href="https://www.arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">preprint</a><a href="https://github.com/aj-das-research/LATA-implementation/" target="_blank" rel="noopener noreferrer">code</a><a href="https://www.youtube.com/watch?v=Lspv-w6CXOU" target="_blank" rel="noopener noreferrer">video</a></p>
+          <p class="pub-links"><a href="https://arxiv.org/pdf/2602.17535" target="_blank" rel="noopener noreferrer">preprint</a><a href="https://github.com/aj-das-research/LATA-implementation/" target="_blank" rel="noopener noreferrer">code</a><a href="https://www.youtube.com/watch?v=Lspv-w6CXOU" target="_blank" rel="noopener noreferrer">video</a></p>
         </div>
       </article>
       <article class="pub" id="pub-cowtalk" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/CoWTalk.png" alt="Teaser figure for Refining 3D Medical Segmentation with Verbal Instruction" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span><a href="https://arxiv.org/pdf/2603.14496" target="_blank" rel="noopener noreferrer">Refining 3D Medical Segmentation with Verbal Instruction</a></p>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2603.14496" target="_blank" rel="noopener noreferrer">Refining 3D Medical Segmentation with Verbal Instruction</a></p>
           <p class="pub-authors">Kangxian Xie, Jiancheng Yang, Nandor Pinter, Chao Wu, <b>Behzad Bozorgtabar</b>, Mingchen Gao</p>
           <p class="pub-venue"><strong>MICCAI 2026</strong></p>
           <p class="pub-links"><a href="https://arxiv.org/pdf/2603.14496" target="_blank" rel="noopener noreferrer">preprint</a></p>
@@ -690,7 +738,7 @@
       <article class="pub pub-selected" id="pub-radfinder" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/radfinder.png" alt="Teaser figure for Learning to Read Where to Look" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span><a href="https://radfinder.github.io/" target="_blank" rel="noopener noreferrer">Learning to Read Where to Look: Disease-Aware Vision–Language Pretraining for 3D CT</a></p>
+          <p class="pub-title"><a href="https://radfinder.github.io/" target="_blank" rel="noopener noreferrer">Learning to Read Where to Look: Disease-Aware Vision–Language Pretraining for 3D CT</a></p>
           <p class="pub-authors">Simon Ging, Philipp Arnold, Sebastian Walter, Hani Alnahas, Hannah Bast, Elmar Kotter, Jiancheng Yang, <b>Behzad Bozorgtabar</b>, Thomas Brox</p>
           <p class="pub-venue"><strong>MICCAI 2026</strong><span class="badge">Oral</span></p>
           <p class="pub-links"><a href="https://radfinder.github.io/" target="_blank" rel="noopener noreferrer">project page</a><a href="https://arxiv.org/pdf/2603.02026" target="_blank" rel="noopener noreferrer">preprint</a></p>
@@ -699,7 +747,7 @@
       <article class="pub" id="pub-refrad2d" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/RefRad2D.png" alt="Teaser figure for Scalable Training of Spatially Grounded 2D Vision–Language Models for Radiology" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span>Scalable Training of Spatially Grounded 2D Vision–Language Models for Radiology</p>
+          <p class="pub-title">Scalable Training of Spatially Grounded 2D Vision–Language Models for Radiology</p>
           <p class="pub-authors">Simon Ging, Yusuf Salcan, Robin Schirrmeister, Philipp Arnold, Elmar Kotter, <b>Behzad Bozorgtabar</b>, Thomas Brox</p>
           <p class="pub-venue"><strong>MICCAI 2026</strong></p>
         </div>
@@ -707,7 +755,7 @@
       <article class="pub" id="pub-prompt-and-probe" data-year="2026" data-tags="adaptation multimodal medical">
         <span class="plate"><img src="images/P2.png" alt="Teaser figure for Prompt and Probe" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span>Prompt and Probe: Data-Efficient Adaptation of Black-Box Foundation Models via Unified Active Visual Prompting</p>
+          <p class="pub-title">Prompt and Probe: Data-Efficient Adaptation of Black-Box Foundation Models via Unified Active Visual Prompting</p>
           <p class="pub-authors">Dwarikanath Mahapatra, Abhijit Das, Sudipta Roy, Manish Pandey, Joy Dhar, Nayyar Zaidi, Zongyuan Ge, <b>Behzad Bozorgtabar</b>, Mauricio Reyes, Imran Razzak</p>
           <p class="pub-venue"><strong>MICCAI 2026</strong></p>
         </div>
@@ -715,7 +763,7 @@
       <article class="pub" id="pub-pg-cidl" data-year="2026" data-tags="medical representation">
         <span class="plate"><img src="images/PG-CIDL.png" alt="Teaser figure for Positive Semi-definite Latent Factor Grouping-Boosted Cluster-reasoning Instance Disentangled Learning for WSI Representation" loading="lazy" decoding="async"></span>
         <div>
-          <p class="pub-title"><span class="tag-new">New</span><a href="https://arxiv.org/pdf/2511.01304" target="_blank" rel="noopener noreferrer">Positive Semi-definite Latent Factor Grouping-Boosted Cluster-reasoning Instance Disentangled Learning for WSI Representation</a></p>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2511.01304" target="_blank" rel="noopener noreferrer">Positive Semi-definite Latent Factor Grouping-Boosted Cluster-reasoning Instance Disentangled Learning for WSI Representation</a></p>
           <p class="pub-authors">Chentao Li, <b>Behzad Bozorgtabar</b>, Yifang Ping, Pan Huang, Jing Qin</p>
           <p class="pub-venue"><strong>MICCAI 2026</strong></p>
           <p class="pub-links"><a href="https://arxiv.org/pdf/2511.01304" target="_blank" rel="noopener noreferrer">preprint</a><a href="https://github.com/Prince-Lee-PathAI/PG-CIDL" target="_blank" rel="noopener noreferrer">code</a></p>
@@ -730,7 +778,7 @@
           <p class="pub-links"><a href="https://arxiv.org/pdf/2505.14511" target="_blank" rel="noopener noreferrer">paper</a><a href="https://github.com/LTS5/ReservoirTTA" target="_blank" rel="noopener noreferrer">code</a></p>
         </div>
       </article>
-      <article class="pub pub-selected" id="pub-univit" data-year="2025" data-tags="representation multimodal">
+      <article class="pub pub-selected" id="pub-univit" data-year="2025" data-tags="multimodal representation">
         <span class="plate"><img src="images/UniViT.png" alt="Teaser figure for UniViT" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://openreview.net/pdf/46f20263cc2abbd139b0f9be3ada52e0fd7427d5.pdf" target="_blank" rel="noopener noreferrer">UniViT: Unifying Image and Video Understanding in One Vision Encoder</a></p>
@@ -757,7 +805,7 @@
           <p class="pub-links"><a href="https://arxiv.org/pdf/2503.17238" target="_blank" rel="noopener noreferrer">paper</a><a href="https://github.com/LTS5/SLIP" target="_blank" rel="noopener noreferrer">code</a></p>
         </div>
       </article>
-      <article class="pub" id="pub-annotsim" data-year="2025" data-tags="anomaly representation">
+      <article class="pub" id="pub-annotsim" data-year="2025" data-tags="representation anomaly">
         <span class="plate"><img src="images/WACV2025.png" alt="Teaser figure for Self-Supervised Anomaly Segmentation via Diffusion Models with Dynamic Transformer UNet" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Kumar_Self-Supervised_Anomaly_Segmentation_via_Diffusion_Models_with_Dynamic_Transformer_UNet_WACV_2025_paper.pdf" target="_blank" rel="noopener noreferrer">Self-Supervised Anomaly Segmentation via Diffusion Models with Dynamic Transformer UNet</a></p>
@@ -820,7 +868,7 @@
           <p class="pub-links"><a href="TeSLA.html">project page</a><a href="https://arxiv.org/pdf/2303.09870.pdf" target="_blank" rel="noopener noreferrer">paper</a><a href="https://github.com/devavratTomar/TeSLA" target="_blank" rel="noopener noreferrer">code</a></p>
         </div>
       </article>
-      <article class="pub pub-selected" id="pub-amae" data-year="2023" data-tags="anomaly medical">
+      <article class="pub pub-selected" id="pub-amae" data-year="2023" data-tags="medical anomaly">
         <span class="plate"><img src="images/amae.png" alt="Teaser figure for AMAE" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://arxiv.org/pdf/2307.12721.pdf" target="_blank" rel="noopener noreferrer">AMAE: Adaptation of Pre-Trained Masked Autoencoder for Dual-Distribution Anomaly Detection in Chest X-Rays</a></p>
@@ -838,7 +886,7 @@
           <p class="pub-links"><a href="ScoreNet.html">project page</a><a href="https://openaccess.thecvf.com/content/WACV2023/papers/Stegmuller_ScoreNet_Learning_Non-Uniform_Attention_and_Augmentation_for_Transformer-Based_Histopathological_Image_WACV_2023_paper.pdf" target="_blank" rel="noopener noreferrer">paper</a><a href="https://github.com/stegmuel/ScoreNet" target="_blank" rel="noopener noreferrer">code</a></p>
         </div>
       </article>
-      <article class="pub" id="pub-bmvc2022-anomaly" data-year="2022" data-tags="anomaly adaptation">
+      <article class="pub" id="pub-bmvc2022-anomaly" data-year="2022" data-tags="adaptation anomaly">
         <span class="plate"><img src="images/BMVC_2022.png" alt="Teaser figure for Anomaly Detection and Localization Using Attention-Guided Synthetic Anomaly and Test-Time Adaptation" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://bmvc2022.mpi-inf.mpg.de/0472.pdf" target="_blank" rel="noopener noreferrer">Anomaly Detection and Localization Using Attention-Guided Synthetic Anomaly and Test-Time Adaptation</a></p>
@@ -883,7 +931,7 @@
           <p class="pub-links"><a href="https://link.springer.com/content/pdf/10.1007/978-3-030-87196-3_59.pdf" target="_blank" rel="noopener noreferrer">paper</a><a href="https://github.com/histocartography/histocartography" target="_blank" rel="noopener noreferrer">code</a></p>
         </div>
       </article>
-      <article class="pub" id="pub-sood" data-year="2021" data-tags="anomaly medical adaptation">
+      <article class="pub" id="pub-sood" data-year="2021" data-tags="adaptation medical anomaly">
         <span class="plate"><img src="images/SOoD.png" alt="Teaser figure for SOoD" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://openaccess.thecvf.com/content/ICCV2021W/CVAMD/papers/Bozorgtabar_SOoD_Self-Supervised_Out-of-Distribution_Detection_Under_Domain_Shift_for_Multi-Class_Colorectal_ICCVW_2021_paper.pdf" target="_blank" rel="noopener noreferrer">SOoD: Self-Supervised Out-of-Distribution Detection Under Domain Shift for Multi-Class Colorectal Cancer Tissue Types</a></p>
@@ -919,7 +967,7 @@
           <p class="pub-links"><a href="https://2021.midl.io/proceedings/abbet21.pdf" target="_blank" rel="noopener noreferrer">paper</a><a href="https://github.com/christianabbet/SRA" target="_blank" rel="noopener noreferrer">code</a></p>
         </div>
       </article>
-      <article class="pub" id="pub-self-taught-ad" data-year="2021" data-tags="anomaly medical">
+      <article class="pub" id="pub-self-taught-ad" data-year="2021" data-tags="medical anomaly">
         <span class="plate"><img src="images/isbi2021.png" alt="Teaser figure for Self-Taught Semi-Supervised Anomaly Detection on Upper Limb X-rays" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9433771" target="_blank" rel="noopener noreferrer">Self-Taught Semi-Supervised Anomaly Detection on Upper Limb X-rays</a></p>
@@ -937,7 +985,7 @@
           <p class="pub-links"><a href="https://openaccess.thecvf.com/content/WACV2021/papers/Rad_Benefiting_From_Bicubically_Down-Sampled_Images_for_Learning_Real-World_Image_Super-Resolution_WACV_2021_paper.pdf" target="_blank" rel="noopener noreferrer">paper</a></p>
         </div>
       </article>
-      <article class="pub" id="pub-salad" data-year="2020" data-tags="anomaly medical">
+      <article class="pub" id="pub-salad" data-year="2020" data-tags="medical anomaly">
         <span class="plate"><img src="images/miccai20_1.png" alt="Teaser figure for SALAD" loading="lazy" decoding="async"></span>
         <div>
           <p class="pub-title"><a href="https://link.springer.com/content/pdf/10.1007%2F978-3-030-59710-8_46.pdf" target="_blank" rel="noopener noreferrer">SALAD: Self-Supervised Aggregation Learning for Anomaly Detection on X-Rays</a></p>
@@ -1036,6 +1084,17 @@
           <li><span class="people-tag">Remote project</span><span class="people-name">Shayan Baghayi Nejad</span> <span class="people-meta">(2025–present) — diffusion models for robust visual perception</span></li>
           <li><span class="people-tag">Remote project</span><span class="people-name">Atharv Kshirsagar</span> <span class="people-meta">(2025–present) — multi-armed bandits for adaptive decision-making</span></li>
         </ul>
+        <!--
+          OPEN POSITIONS. Delete a <li> once its deadline has passed. When none are left, delete this
+          heading and list, the "Hiring ..." item in News and the first sentence of "Prospective students"
+          in Contact.
+        -->
+        <h3 class="people-group" id="positions">Open positions</h3>
+        <ul class="people">
+          <li><span class="people-tag">PhD · DFF-funded</span><span class="people-name">Tactile learning and safe adaptation</span><br><span class="people-meta">Deadline 4 January 2027 · <a href="storm.html">STORM</a> project · <a href="https://lnkd.in/egS9JY_h" target="_blank" rel="noopener noreferrer">details and apply</a></span></li>
+          <li><span class="people-tag">PhD · AUFF-funded</span><span class="people-name">Robot foundation models and world models</span><br><span class="people-meta">Deadline 31 January 2027 · <a href="https://lnkd.in/et_eguyp" target="_blank" rel="noopener noreferrer">details and apply</a></span></li>
+          <li><span class="people-tag">Postdoc</span><span class="people-name">Learning, planning and adaptation</span><br><span class="people-meta">Deadline 29 January 2027 · <a href="https://lnkd.in/e-38S_Mk" target="_blank" rel="noopener noreferrer">details and apply</a></span></li>
+        </ul>
       </div>
     </div>
     <div class="people-grid">
@@ -1065,7 +1124,7 @@
         <li><span class="people-name">Prof. Roland Goecke</span> <span class="people-meta">UNSW Canberra, Australia &middot; my PhD supervisor</span></li>
         <li><span class="people-name">Prof. Jean-Philippe Thiran</span> <span class="people-meta">EPFL, Switzerland</span></li>
         <li><span class="people-name">Prof. Imran Razzak</span> <span class="people-meta">MBZUAI, UAE</span></li>
-        <li><span class="people-name">Prof. Xiaxiao Li</span> <span class="people-meta">UBC, Canada</span></li>
+        <li><span class="people-name">Prof. Xiaoxiao Li</span> <span class="people-meta">UBC, Canada</span></li>
         <li><span class="people-name">Prof. Sudipta Roy</span> <span class="people-meta">Jio Institute, India</span></li>
         <li><span class="people-name">Prof. Mauricio Reyes</span> <span class="people-meta">University of Bern, Switzerland</span></li>
         <li><span class="people-name">Prof. Jiancheng Yang</span> <span class="people-meta">Aalto University, Finland</span></li>
@@ -1164,7 +1223,8 @@
       </div>
       <div class="contact-card">
         <h3>Prospective students</h3>
-        <p>Open PhD and project positions are announced on the <a href="https://ece.au.dk/en/research/research-areas-department-of-electrical-and-computer-engineering-technical-sciences-aarhus-university/signal-processing-and-machine-learning/translate-to-english-research-groups-alt/adaptive-agentic-ai-a3-lab/open-positions" target="_blank" rel="noopener noreferrer">A3 Lab open-positions page</a>.</p>
+        <p>Two PhD positions and one postdoc position are <a href="#positions">open now</a>, with deadlines in January 2027.</p>
+        <p>Later PhD and project positions are announced on the <a href="https://ece.au.dk/en/research/research-areas-department-of-electrical-and-computer-engineering-technical-sciences-aarhus-university/signal-processing-and-machine-learning/translate-to-english-research-groups-alt/adaptive-agentic-ai-a3-lab/open-positions" target="_blank" rel="noopener noreferrer">A3 Lab open-positions page</a>.</p>
       </div>
       <div class="contact-card">
         <h3>Profiles</h3>
