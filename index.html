@@ -159,14 +159,6 @@
           <p>Models are trained once and then meet conditions that keep moving. This theme develops methods that adapt at deployment time, without source data or labels. The work includes self-training with learned adversarial augmentations, learnable test-time augmentation for medical image segmentation, normalisation statistics that stay correct when test streams are temporally correlated, a reservoir of specialised models that recognises recurring domains instead of relearning them, and an associative long-term memory that recalls earlier adaptation when a condition returns. Across these projects the question is how adaptation can stay stable over long, evolving deployments.</p>
           <ul class="theme-papers">
           <li class="mini">
-            <span class="plate"><img src="images/ENGRAM.png" alt="Teaser figure for ENGRAM" loading="lazy" decoding="async"></span>
-            <div>
-              <p class="mini-title"><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">ENGRAM: Associative Recall for Prolonged Test-Time Adaptation</a></p>
-              <p class="mini-venue">ICLR 2027</p>
-              <p class="mini-links"><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">preprint</a> &middot; <a href="https://github.com/A3-Lab-AU/ENGRAM" target="_blank" rel="noopener noreferrer">code</a></p>
-            </div>
-          </li>
-          <li class="mini">
             <span class="plate"><img src="images/ReservoirTTA.png" alt="Teaser figure for ReservoirTTA" loading="lazy" decoding="async"></span>
             <div>
               <p class="mini-title"><a href="https://arxiv.org/pdf/2505.14511" target="_blank" rel="noopener noreferrer">ReservoirTTA: Prolonged Test-time Adaptation for Evolving and Recurring Domains</a></p>
@@ -209,20 +201,6 @@
         <div class="theme-body">
           <p>Foundation models now read radiology images, answer medical questions and ground language in anatomy, yet confident errors and hallucinated findings remain. This theme builds multimodal medical AI whose uncertainty is explicit. It includes transductive conformal prediction that returns set-valued answers with coverage guarantees for medical vision–language models, counterfactual decoding that suppresses hallucinations in medical visual question answering, disease-aware vision–language pretraining for 3D CT, and prompt learning with vision–language models for few-shot histopathology. Recent work maps where a model's verification of its own answers is reliable and repairs it where it is not, and identifies fixation heads that steer which image region a model describes.</p>
           <ul class="theme-papers">
-          <li class="mini">
-            <span class="plate"><img src="images/Fixation.png" alt="Teaser figure for Steerable but Not Readable" loading="lazy" decoding="async"></span>
-            <div>
-              <p class="mini-title">Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</p>
-              <p class="mini-venue">ICLR 2027</p>
-            </div>
-          </li>
-          <li class="mini">
-            <span class="plate"><img src="images/Mirage.png" alt="Teaser figure for Verification Mirage" loading="lazy" decoding="async"></span>
-            <div>
-              <p class="mini-title">Verification Mirage: Mapping and Repairing the Reliability Boundary of Self-Verification in Medical VQA</p>
-              <p class="mini-venue">ICLR 2027</p>
-            </div>
-          </li>
           <li class="mini">
             <span class="plate"><img src="images/ULTRA.png" alt="Teaser figure for ULTRA" loading="lazy" decoding="async"></span>
             <div>
@@ -392,7 +370,7 @@
       </li>
       <li class="news-item">
         <time class="news-date" datetime="2026-12">December 2026</time>
-        <p class="news-text">Three papers have been accepted to ICLR 2027 — <a href="#pub-engram">ENGRAM</a> on associative recall for prolonged test-time adaptation, <a href="#pub-fixation-heads">Steerable but Not Readable</a> on fixation heads in medical vision–language models, and <a href="#pub-verification-mirage">Verification Mirage</a> on the reliability boundary of self-verification in medical VQA.</p>
+        <p class="news-text">Three papers have been accepted to ICLR 2027.</p>
       </li>
       <li class="news-item">
         <time class="news-date" datetime="2026-12">December 2026</time>
@@ -624,7 +602,6 @@
       <div class="chip-group" role="group" aria-label="Year">
         <span class="chip-group-label">Year</span>
         <button class="chip" type="button" aria-pressed="true" data-filter="year" data-value="all">All</button>
-        <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2027">2027</button>
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2026">2026</button>
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2025">2025</button>
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="2024">2024</button>
@@ -632,7 +609,7 @@
         <button class="chip" type="button" aria-pressed="false" data-filter="year" data-value="older">2022 and earlier</button>
       </div>
       <div class="pub-status">
-        <p class="pub-count" aria-live="polite">Showing 15 of 46 publications</p>
+        <p class="pub-count" aria-live="polite">Showing 12 of 43 publications</p>
         <button class="pub-reset pub-reset-inline" type="button" hidden>Reset filters</button>
       </div>
     </div>
@@ -648,32 +625,7 @@
       <span class="plate"> so every figure sits in the same framed plate, and leave out
       the <p class="pub-links"> line rather than linking to a page that does not exist yet.
     -->
-    <div class="pub-list" id="pub-list" data-view="selected" data-total="46">
-      <article class="pub pub-selected" id="pub-engram" data-year="2027" data-tags="adaptation">
-        <span class="plate"><img src="images/ENGRAM.png" alt="Teaser figure for ENGRAM" loading="lazy" decoding="async"></span>
-        <div>
-          <p class="pub-title"><span class="tag-new">New</span><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">ENGRAM: Associative Recall for Prolonged Test-Time Adaptation</a></p>
-          <p class="pub-authors">Dwarikanath Mahapatra, Abhijit Das, Sudipta Roy, Zongyuan Ge, Jiancheng Yang, Xiaoxiao Li, Imran Razzak, <b>Behzad Bozorgtabar</b></p>
-          <p class="pub-venue"><strong>ICLR 2027</strong></p>
-          <p class="pub-links"><a href="https://arxiv.org/pdf/2612.24945" target="_blank" rel="noopener noreferrer">preprint</a><a href="https://github.com/A3-Lab-AU/ENGRAM" target="_blank" rel="noopener noreferrer">code</a></p>
-        </div>
-      </article>
-      <article class="pub pub-selected" id="pub-fixation-heads" data-year="2027" data-tags="multimodal medical">
-        <span class="plate"><img src="images/Fixation.png" alt="Teaser figure for Steerable but Not Readable" loading="lazy" decoding="async"></span>
-        <div>
-          <p class="pub-title"><span class="tag-new">New</span>Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</p>
-          <p class="pub-authors">Abhijit Das, Utathya Aich, <b>Behzad Bozorgtabar</b>, Dwarikanath Mahapatra, Imran Razzak</p>
-          <p class="pub-venue"><strong>ICLR 2027</strong></p>
-        </div>
-      </article>
-      <article class="pub pub-selected" id="pub-verification-mirage" data-year="2027" data-tags="multimodal medical">
-        <span class="plate"><img src="images/Mirage.png" alt="Teaser figure for Verification Mirage" loading="lazy" decoding="async"></span>
-        <div>
-          <p class="pub-title"><span class="tag-new">New</span>Verification Mirage: Mapping and Repairing the Reliability Boundary of Self-Verification in Medical VQA</p>
-          <p class="pub-authors">Ruinan Jin, Beidi Zhao, Myeongkyun Kang, Jiaqi Liu, <b>Behzad Bozorgtabar</b>, Qiong Zhang, Xiaoxiao Li</p>
-          <p class="pub-venue"><strong>ICLR 2027</strong></p>
-        </div>
-      </article>
+    <div class="pub-list" id="pub-list" data-view="selected" data-total="43">
       <article class="pub" id="pub-ultra" data-year="2026" data-tags="multimodal medical">
         <span class="plate"><img src="images/ULTRA.png" alt="Teaser figure for ULTRA" loading="lazy" decoding="async"></span>
         <div>
@@ -1079,9 +1031,10 @@
       <div>
         <h3 class="people-group">Current</h3>
         <ul class="people">
-          <li><span class="people-tag">ELLIS PhD exchange</span><span class="people-name">Simon Ging</span> <span class="people-meta">(2026–present)</span></li>
-          <li><span class="people-tag">PhD · Aarhus University</span><span class="people-name">Andro Erdelez</span> <span class="people-meta">(2026–present)</span></li>
-          <li><span class="people-tag">Remote researcher</span><span class="people-name">Abhijit Das</span> <span class="people-meta">(2026–present)</span></li>
+          <li><span class="people-tag">ELLIS PhD exchange</span><span class="people-name">Simon Ging</span> <span class="people-meta">(2026–present) — vision–language modelling for radiology</span></li>
+          <li><span class="people-tag">PhD · Aarhus University</span><span class="people-name">Andro Erdelez</span> <span class="people-meta">(2026–present) — previously an ELLIS MSc student working on hyperbolic vision–language models</span></li>
+          <li><span class="people-tag">Remote project</span><span class="people-name">Shayan Baghayi Nejad</span> <span class="people-meta">(2025–present) — diffusion models for robust visual perception</span></li>
+          <li><span class="people-tag">Remote project</span><span class="people-name">Atharv Kshirsagar</span> <span class="people-meta">(2025–present) — multi-armed bandits for adaptive decision-making</span></li>
         </ul>
         <!--
           OPEN POSITIONS. Delete a <li> once its deadline has passed. When none are left, delete this
